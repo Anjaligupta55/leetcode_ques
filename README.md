@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0322-coin-change) |
 | [0695-max-area-of-island](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0733-flood-fill) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Anjaligupta55/leetcode_ques/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/Anjaligupta55/leetcode_ques/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/Anjaligupta55/leetcode_ques/tree/master/1254-number-of-closed-islands) |
@@ -584,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Anjaligupta55/leetcode_ques/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -593,6 +595,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Anjaligupta55/leetcode_ques/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Counting Sort
 |  |
