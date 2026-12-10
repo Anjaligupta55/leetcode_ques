@@ -11,23 +11,13 @@
  */
 class Solution {
 public:
-    bool isSameTree(TreeNode* r1, TreeNode* r2) {
-        
-       if (!r1 && !r2){
-            return true;
+    bool isSameTree(TreeNode* p, TreeNode* q) {
+        if(p==NULL || q==NULL){
+            return p==q;
         }
-        if (!r1 || !r2){
+        if(p->val!=q->val){
             return false;
         }
-        return r1->val==r2->val && isSameTree(r1->left,r2->left)&& isSameTree(r1->right,r2->right);
-    // if (r1!=NULL && r2!=NULL){
-    //     if (r1->val!=r2->val){
-    //         return false;
-    //     }
-    //     isSameTree(r1->left,r2->left);
-    //     isSameTree(r1->right,r2->right);
-    // }
-    // return true;
+        return isSameTree(p->left,q->left) && isSameTree(p->right,q->right);
     }
-    
 };
