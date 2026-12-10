@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0695-max-area-of-island) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0322-coin-change) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0662-maximum-width-of-binary-tree) |
@@ -594,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0662-maximum-width-of-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -606,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0662-maximum-width-of-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Anjaligupta55/leetcode_ques/tree/master/0958-check-completeness-of-a-binary-tree) |
